@@ -1,1 +1,1 @@
-Welcome to the article wiki!
+Today we have a life circle to work with Author, Category, Article and Comments.
