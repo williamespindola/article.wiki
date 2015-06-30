@@ -2,5 +2,5 @@ Via Composer
 ```shell
 $ composer require williamespindola/article
 ```
-Database Schema
+Database Schema  
 Use [sql schemas](data/schema/) to install just replace all `dbname` for your database name.
